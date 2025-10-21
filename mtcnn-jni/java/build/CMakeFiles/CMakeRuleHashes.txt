@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+043430b781eef90e63a8217ecd3c52cc CMakeFiles/mtcnn_java
+b1f34c330d86dc030563854f65864515 classes/com/mtcnn/TestMTCNN.class
+1a7283be5e2ff46b68c8afcf77e5345b mtcnn.jar

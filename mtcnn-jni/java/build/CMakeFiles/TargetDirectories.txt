@@ -1,0 +1,3 @@
+/Users/tungnguyen/Documents/work/Vision_pipeline/mtcnn_cpp/mtcnn-opencv/mtcnn-jni/java/build/CMakeFiles/mtcnn_java.dir
+/Users/tungnguyen/Documents/work/Vision_pipeline/mtcnn_cpp/mtcnn-opencv/mtcnn-jni/java/build/CMakeFiles/edit_cache.dir
+/Users/tungnguyen/Documents/work/Vision_pipeline/mtcnn_cpp/mtcnn-opencv/mtcnn-jni/java/build/CMakeFiles/rebuild_cache.dir

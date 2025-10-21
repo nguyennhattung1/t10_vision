@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/tungnguyen/Documents/work/Vision_pipeline/mtcnn_cpp/mtcnn-opencv/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

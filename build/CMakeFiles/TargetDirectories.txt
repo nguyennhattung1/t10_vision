@@ -1,0 +1,4 @@
+/Users/tungnguyen/Documents/work/Vision_pipeline/mtcnn_cpp/mtcnn-opencv/build/CMakeFiles/infer_photo.dir
+/Users/tungnguyen/Documents/work/Vision_pipeline/mtcnn_cpp/mtcnn-opencv/build/CMakeFiles/infer_cam.dir
+/Users/tungnguyen/Documents/work/Vision_pipeline/mtcnn_cpp/mtcnn-opencv/build/CMakeFiles/edit_cache.dir
+/Users/tungnguyen/Documents/work/Vision_pipeline/mtcnn_cpp/mtcnn-opencv/build/CMakeFiles/rebuild_cache.dir
